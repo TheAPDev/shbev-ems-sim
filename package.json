@@ -1,0 +1,35 @@
+{
+  "name": "shbev-ems-sim",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Research simulation of the solar–hydrogen–battery hybrid EV energy management system described in Sharma et al. (2026), doi:10.5281/zenodo.21597354",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "data:build": "node scripts/build-datasets.mjs",
+    "data:seed-sql": "node scripts/build-seed-sql.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.117.3",
+    "d3-scale": "^4.0.2",
+    "d3-shape": "^3.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/d3-scale": "^4.0.9",
+    "@types/d3-shape": "^3.1.7",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.0",
+    "vitest": "^5.0.4"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.local
+*.local
+.deploy_tmp/
+.vercel/
+tsconfig.tsbuildinfo
+.claude/settings.local.json
+__pycache__/
+*.pyc
+~$*

@@ -1,0 +1,5 @@
+# Python packages for make_figures.py, verify_references.py and manuscript/build_manuscript.py
+matplotlib==3.9.2
+numpy==2.1.1
+python-docx==1.1.2
+pymupdf>=1.25

@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="198.18pt" height="257.904pt" viewBox="0 0 198.18 257.904" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-14T06:42:24.046354</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 257.904 
+L 198.18 257.904 
+L 198.18 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 11.5956 36.29328 
+L 186.5844 36.29328 
+Q 192.4434 36.29328 192.4434 33.10548 
+L 192.4434 14.40372 
+Q 192.4434 11.21592 186.5844 11.21592 
+L 11.5956 11.21592 
+Q 5.7366 11.21592 5.7366 14.40372 
+L 5.7366 33.10548 
+Q 5.7366 36.29328 11.5956 36.29328 
+z
+" clip-path="url(#p7e68bda6ad)" style="fill: #ffffff; stroke: #999999; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 11.5956 66.57738 
+L 186.5844 66.57738 
+Q 192.4434 66.57738 192.4434 63.38958 
+L 192.4434 44.68782 
+Q 192.4434 41.50002 186.5844 41.50002 
+L 11.5956 41.50002 
+Q 5.7366 41.50002 5.7366 44.68782 
+L 5.7366 63.38958 
+Q 5.7366 66.57738 11.5956 66.57738 
+z
+" clip-path="url(#p7e68bda6ad)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 11.5956 96.86148 
+L 186.5844 96.86148 
+Q 192.4434 96.86148 192.4434 93.67368 
+L 192.4434 74.97192 
+Q 192.4434 71.78412 186.5844 71.78412 
+L 11.5956 71.78412 
+Q 5.7366 71.78412 5.7366 74.97192 
+L 5.7366 93.67368 
+Q 5.7366 96.86148 11.5956 96.86148 
+z
+" clip-path="url(#p7e68bda6ad)" style="fill: #ffffff; stroke: #e69f00; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 11.5956 127.14558 
+L 186.5844 127.14558 
+Q 192.4434 127.14558 192.4434 123.95778 
+L 192.4434 105.25602 
+Q 192.4434 102.06822 186.5844 102.06822 
+L 11.5956 102.06822 
+Q 5.7366 102.06822 5.7366 105.25602 
+L 5.7366 123.95778 
+Q 5.7366 127.14558 11.5956 127.14558 
+z
+" clip-path="url(#p7e68bda6ad)" style="fill: #ffffff; stroke: #56b4e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 11.5956 157.42968 
+L 186.5844 157.42968 
+Q 192.4434 157.42968 192.4434 154.24188 
+L 192.4434 135.54012 
+Q 192.4434 132.35232 186.5844 132.35232 
+L 11.5956 132.35232 
+Q 5.7366 132.35232 5.7366 135.54012 
+L 5.7366 154.24188 
+Q 5.7366 157.42968 11.5956 157.42968 
+z
+" clip-path="url(#p7e68bda6ad)" style="fill: #ffffff; stroke: #0072b2; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 11.5956 187.71378 
+L 186.5844 187.71378 
+Q 192.4434 187.71378 192.4434 184.52598 
+L 192.4434 165.82422 
+Q 192.4434 162.63642 186.5844 162.63642 
+L 11.5956 162.63642 
+Q 5.7366 162.63642 5.7366 165.82422 
+L 5.7366 184.52598 
+Q 5.7366 187.71378 11.5956 187.71378 
+z
+" clip-path="url(#p7e68bda6ad)" style="fill: #ffffff; stroke: #cc79a7; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 11.5956 217.99788 
+L 186.5844 217.99788 
+Q 192.4434 217.99788 192.4434 214.81008 
+L 192.4434 196.10832 
+Q 192.4434 192.92052 186.5844 192.92052 
+L 11.5956 192.92052 
+Q 5.7366 192.92052 5.7366 196.10832 
+L 5.7366 214.81008 
+Q 5.7366 217.99788 11.5956 217.99788 
+z
+" clip-path="url(#p7e68bda6ad)" style="fill: #ffffff; stroke: #009e73; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 11.5956 248.28198 
+L 186.5844 248.28198 
+Q 192.4434 248.28198 192.4434 245.09418 
+L 192.4434 226.39242 
+Q 192.4434 223.20462 186.5844 223.20462 
+L 11.5956 223.20462 
+Q 5.7366 223.20462 5.7366 226.39242 
+L 5.7366 245.09418 
+Q 5.7366 248.28198 11.5956 248.28198 
+z
+" clip-path="url(#p7e68bda6ad)" style="fill: #ffffff; stroke: #d55e00; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font: 700 7.2px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="13.158" y="19.524113" transform="rotate(-0 13.158 19.524113)">Inputs</text>
+   </g>
+   <g id="text_2">
+    <text style="font: 6.1px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(13.158 25.733866)">Drive cycle (WLTC/EPA, 1 s) · hourly GHI, T (NASA POWER)</text>
+    <text style="font: 6.1px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(13.158 32.132956)">synthetic trip schedule · vehicle parameters</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 99.09 37.974658 
+Q 99.09 38.629785 99.09 38.502289 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 100.69 35.302289 
+L 99.09 38.502289 
+L 97.49 35.302289 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font: 700 7.2px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="13.158" y="49.808213" transform="rotate(-0 13.158 49.808213)">Road load</text>
+   </g>
+   <g id="text_4">
+    <!-- $P_{wheel} = v\,(ma + mgC_{rr}\cos\theta + \frac{1}{2}\rho C_dAv^2 + mg\sin\theta)$ -->
+    <g transform="translate(13.158 59.1303)">
+     <text>
+      <tspan style="font: italic 6.1px 'STIXGeneral'" x="0 19.973676 25.46984 29.892081 38.925214 43.347455 46.409955 62.996717 74.807484 77.894474 84.38766 88.13003 99.591542 104.013783 114.961196" y="-0.8781249999999998">PvmamgCθρCAvmgθ</tspan>
+      <tspan style="font: italic 4.27px 'STIXGeneral'" x="3.742371 6.602132 8.745882 10.64953 12.553178 50.495328 52.163158 81.979847" y="-0.0859375">wheelrrd</tspan>
+      <tspan style="font: 6.1px 'STIXGeneral'" x="14.89361 23.430228 33.845148 54.095051 56.814548 59.877048 66.821168 94.511476 107.076283 109.458897 111.161641 117.901198" y="-0.8781249999999998">=(+cos++sin)</tspan>
+      <tspan style="font: 4.27px 'STIXGeneral'" x="71.901234 71.901234 91.219215" y="-3.15625 1.59375 -2.990625">122</tspan>
+     </text>
+     <rect x="71.901234" y="-2.63125" width="2.14375" height="0.38125"/>
+    </g>
+   </g>
+   <g id="patch_11">
+    <path d="M 99.09 68.258758 
+Q 99.09 68.913885 99.09 68.786389 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 100.69 65.586389 
+L 99.09 68.786389 
+L 97.49 65.586389 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font: 700 7.2px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="13.158" y="80.092313" transform="rotate(-0 13.158 80.092313)">PV model</text>
+   </g>
+   <g id="text_6">
+    <!-- $P_{pv} = P_{STC}\,(G/1000)\,PR\,[1+\gamma(T_c-25)]$ -->
+    <g transform="translate(13.158 89.2924)">
+     <text>
+      <tspan style="font: italic 6.1px 'STIXGeneral'" x="0 14.035489 28.205951 49.357603 53.099974 68.646025 73.196883" y="-0.875">PPGPRγT</tspan>
+      <tspan style="font: italic 4.27px 'STIXGeneral'" x="3.742371 5.903264 17.777859 19.921609 22.305461 76.602385" y="-0.08281250000000018">pvSTCc</tspan>
+      <tspan style="font: 6.1px 'STIXGeneral'" x="8.955423 26.16634 32.628193 34.330936 37.393436 40.455936 43.518436 46.580936 57.579399 59.619011 63.565959 71.157271 79.654544 84.73461 87.79711 90.85961 92.899222" y="-0.875">=(/1000)[1+(−25)]</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="patch_12">
+    <path d="M 99.09 98.542858 
+Q 99.09 99.197985 99.09 99.070489 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 100.69 95.870489 
+L 99.09 99.070489 
+L 97.49 95.870489 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font: 700 7.2px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="13.158" y="110.376413" transform="rotate(-0 13.158 110.376413)">EMS rule</text>
+   </g>
+   <g id="text_8">
+    <!-- Speed threshold $v_{th}$ + SOC recovery band -->
+    <g transform="translate(13.158 116.596173)">
+     <text>
+      <tspan style="font: 6.1px 'Times New Roman'" x="0 3.406433 6.468933 9.1875 11.906067 14.968567 16.499817 18.201538 21.264038 23.303711 26.022278 28.405884 31.468384 34.530884 36.232605 39.295105 47.145586 48.676836 52.13112 53.66237 57.068803 61.492082 65.577409 67.108659 69.148332 71.866899 74.585466 77.647966 80.710466 83.429033 85.468706 88.531206 90.062456 93.124956 95.843523 98.906023" y="-0.828125">Speed threshold  + SOC recovery band</tspan>
+      <tspan style="font: italic 6.1px 'STIXGeneral'" x="40.826355" y="-0.828125">v</tspan>
+      <tspan style="font: italic 4.27px 'STIXGeneral'" x="43.545853 44.737773" y="-0.03593750000000018">th</tspan>
+     </text>
+    </g>
+    <text style="font: 6.1px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(13.158 123.020998)">→ fuel-cell command (ramp-limited)</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 99.09 128.826958 
+Q 99.09 129.482085 99.09 129.354589 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 100.69 126.154589 
+L 99.09 129.354589 
+L 97.49 126.154589 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font: 700 7.2px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="13.158" y="140.660513" transform="rotate(-0 13.158 140.660513)">Allocation</text>
+   </g>
+   <g id="text_10">
+    <!-- Eq. (1) power balance · Eq. (2) SOC · Eq. (3) H$_2$ -->
+    <g transform="translate(13.158 146.8411)">
+     <text>
+      <tspan style="font: 6.1px 'Times New Roman'" x="0 3.741394 6.803894 8.335144 9.866394 11.906067 14.968567 17.00824 18.53949 21.60199 24.66449 29.087769 31.806335 33.846008 35.377258 38.439758 41.158325 42.860046 45.578613 48.641113 51.35968 54.078247 55.609497 57.64917 59.18042 62.921814 65.984314 67.515564 69.046814 71.086487 74.148987 76.18866 77.71991 81.126343 85.549622 89.634949 91.166199 93.205872 94.737122 98.478516 101.541016 103.072266 104.603516 106.643188 109.705688 111.745361 113.276611" y="-0.828125">Eq. (1) power balance · Eq. (2) SOC · Eq. (3) H</tspan>
+      <tspan style="font: 4.27px 'STIXGeneral'" x="117.792312" y="-0.03593750000000018">2</tspan>
+     </text>
+    </g>
+    <!-- limits: SOC, battery power, $P_{FC}$, tank -->
+    <g transform="translate(13.158 153.3071)">
+     <text>
+      <tspan style="font: 6.1px 'Times New Roman'" x="0 1.701721 3.403442 8.167664 9.869385 11.571106 13.954712 15.656433 17.187683 20.594116 25.017395 29.102722 30.633972 32.165222 35.227722 37.946289 39.64801 41.349731 44.068298 46.107971 49.170471 50.701721 53.764221 56.826721 61.25 63.968567 66.00824 67.53949 78.556593 80.087843 81.619093 83.320815 86.039381 89.101881" y="-0.828125">limits: SOC, battery power, , tank</tspan>
+      <tspan style="font: italic 6.1px 'STIXGeneral'" x="69.07074" y="-0.828125">P</tspan>
+      <tspan style="font: italic 4.27px 'STIXGeneral'" x="72.81311 75.43277" y="-0.03593750000000018">FC</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="patch_14">
+    <path d="M 99.09 159.111058 
+Q 99.09 159.766185 99.09 159.638689 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 100.69 156.438689 
+L 99.09 159.638689 
+L 97.49 156.438689 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font: 700 7.2px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="13.158" y="170.994113" transform="rotate(-0 13.158 170.994113)">Ledger + metrics</text>
+   </g>
+   <g id="text_12">
+    <!-- Energy ledger (J) → 48 metrics, Eq. (4) $J$ -->
+    <g transform="translate(13.158 180.3582)">
+     <text>
+      <tspan style="font: 6.1px 'Times New Roman'" x="0 3.741394 6.803894 9.522461 11.562134 14.624634 17.687134 19.218384 20.920105 23.638672 26.701172 29.763672 32.482239 34.521912 36.053162 38.092834 40.47644 42.516113 44.047363 50.172363 51.703613 54.766113 57.828613 59.359863 64.124084 66.842651 68.544373 70.584045 72.285767 75.004333 77.387939 78.919189 80.450439 84.191833 87.254333 88.785583 90.316833 92.356506 95.419006 97.458679" y="-0.828125">Energy ledger (J) → 48 metrics, Eq. (4) </tspan>
+      <tspan style="font: italic 6.1px 'STIXGeneral'" x="98.989929" y="-0.828125">J</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="patch_15">
+    <path d="M 99.09 189.395158 
+Q 99.09 190.050285 99.09 189.922789 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 100.69 186.722789 
+L 99.09 189.922789 
+L 97.49 186.722789 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font: 700 7.2px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="13.158" y="201.228713" transform="rotate(-0 13.158 201.228713)">Verification</text>
+   </g>
+   <g id="text_14">
+    <text style="font: 6.1px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="13.158" y="210.638011" transform="rotate(-0 13.158 210.638011)">16 physical-identity checks per run</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 99.09 219.679258 
+Q 99.09 220.334385 99.09 220.206889 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 100.69 217.006889 
+L 99.09 220.206889 
+L 97.49 217.006889 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <text style="font: 700 7.2px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="13.158" y="231.512813" transform="rotate(-0 13.158 231.512813)">Record</text>
+   </g>
+   <g id="text_16">
+    <text style="font: 6.1px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="13.158" y="240.922111" transform="rotate(-0 13.158 240.922111)">Config + model/data versions + SHA-256 hash</text>
+   </g>
+   <g id="text_17">
+    <text style="font: italic 5.6px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: end" x="188.928" y="253.2762" transform="rotate(-0 188.928 253.2762)">loop: every 1 s step (trip) or hour (duty, parked)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7e68bda6ad">
+   <rect x="1.44" y="1.44" width="195.3" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>

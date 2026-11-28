@@ -1,0 +1,69 @@
+
+ RUN  v5.0.4 D:/Downloads/research bits dubai
+
+ ✓ tests/integrity.test.ts > engine ↔ database reference data > every metric key, parameter path, preset and the model version are present in the migrations 6ms
+ ✓ tests/integrity.test.ts > engine ↔ database reference data > migrations never drop tables or truncate data 1ms
+ ✓ tests/integrity.test.ts > engine ↔ database reference data > presets are valid and the metric keys are unique 2ms
+ ✓ tests/integrity.test.ts > comparison arithmetic > reports absolute and percentage change, and refuses % against a zero baseline 1ms
+ ✓ tests/export.test.ts > CSV export > quotes fields per RFC 4180 and blanks non-finite numbers 5ms
+ ✓ tests/export.test.ts > CSV export > converts column arrays (including typed arrays) to rows 1ms
+ ✓ tests/export.test.ts > CSV export > produces safe file names 1ms
+ ✓ tests/validation.test.ts > analytical reference cases > constant-acceleration inertial work equals ½·m·v² exactly (trapezoidal mean speed) 5ms
+ ✓ tests/validation.test.ts > analytical reference cases > steady 72 km/h cruise for one hour: distance 72 km and traction energy from the closed form 16ms
+ ✓ tests/validation.test.ts > analytical reference cases > steady fuel-cell operation: hydrogen = P·t / (η·LHV) 6ms
+ ✓ tests/validation.test.ts > analytical reference cases > constant battery discharge: ΔSOC = P·t / (η_dis·C) 1ms
+ ✓ tests/validation.test.ts > analytical reference cases > PV: NOCT conditions give T_cell = NOCT; STC with PR = 1 gives rated power 3ms
+ ✓ tests/validation.test.ts > analytical reference cases > an empty tank caps fuel-cell output at what the remaining hydrogen can deliver 2ms
+ ✓ tests/validation.test.ts > run validation checks > every preset × cycle × strategy passes all hard checks 62ms
+ ✓ tests/validation.test.ts > run validation checks > flags unmet demand as an advisory warning, not a failure 4ms
+ ✓ tests/experiments.test.ts > duty simulation > hourly series sum to run totals and the bus balance closes 47ms
+ ✓ tests/experiments.test.ts > duty simulation > parked PV charging raises SOC during daylight and is lost when disabled 2ms
+ ✓ tests/experiments.test.ts > duty simulation > curtails PV once the battery is full 1ms
+ ✓ tests/experiments.test.ts > duty simulation > scales PV with the irradiance lever and refuels at midnight 69ms
+ ✓ tests/validation.test.ts > run validation checks > detects a corrupted ledger (energy conservation violated) 3ms
+ ✓ tests/validation.test.ts > run validation checks > duty runs pass hydrogen-inventory, PV-bound and SOC checks, including refuelling 29ms
+ ✓ tests/validation.test.ts > horizon control > repeating a cycle multiplies distance and duration 10ms
+ ✓ tests/validation.test.ts > sensitivity and uncertainty > PRNG is deterministic per seed and statistics are correct on known data 2ms
+ ✓ tests/validation.test.ts > sensitivity and uncertainty > one-at-a-time sensitivity moves outputs in physically expected directions 11ms
+ ✓ tests/validation.test.ts > sensitivity and uncertainty > Monte Carlo is reproducible from its seed and respects parameter bounds 93ms
+ ✓ tests/validation.test.ts > sensitivity and uncertainty > weather-year enumeration simulates every day and sunnier days yield more PV 3ms
+ ✓ tests/physics.test.ts > datasets > drive cycles reproduce their published reference distances 4ms
+ ✓ tests/physics.test.ts > road load (Ext. 1) > matches the closed form at constant speed on a flat road 1ms
+ ✓ tests/physics.test.ts > road load (Ext. 1) > is zero at standstill and negative when decelerating 1ms
+ ✓ tests/physics.test.ts > road load (Ext. 1) > grade adds m·g·sinθ·v 0ms
+ ✓ tests/physics.test.ts > paper equations > Eq. 2 is reproduced exactly with unit efficiencies (discharge and charge) 1ms
+ ✓ tests/physics.test.ts > paper equations > Eq. 3: hydrogen equals FC energy over η_FC·LHV 12ms
+ ✓ tests/physics.test.ts > paper equations > Eq. 1 holds at every step and the run-level bus balance closes 25ms
+ ✓ tests/physics.test.ts > paper equations > battery cell energy change equals SOC change × capacity 9ms
+ ✓ tests/physics.test.ts > paper equations > speed-threshold rule: fuel cell is off below the threshold unless in recovery 19ms
+ ✓ tests/physics.test.ts > physical bounds > SOC stays within limits and hydrogen never goes negative 626ms
+ ✓ tests/physics.test.ts > physical bounds > PV output is zero at night and falls with cell temperature 2ms
+ ✓ tests/physics.test.ts > physical bounds > a stationary vehicle travels nowhere and only auxiliaries draw power 6ms
+ ✓ tests/physics.test.ts > physical bounds > flags unmet demand when power limits are exceeded instead of violating them 12ms
+ ✓ tests/physics.test.ts > parameter sensitivity (physically expected directions) > more irradiance → more PV used and less SOC-corrected hydrogen 7ms
+ ✓ tests/physics.test.ts > parameter sensitivity (physically expected directions) > more mass → more traction energy 7ms
+ ✓ tests/physics.test.ts > parameter sensitivity (physically expected directions) > higher fuel-cell efficiency → less hydrogen for the same dispatch 11ms
+ ✓ tests/physics.test.ts > parameter sensitivity (physically expected directions) > raising the switching threshold reduces fuel-cell on-time 7ms
+ ✓ tests/physics.test.ts > parameter sensitivity (physically expected directions) > disabling PV zeroes every PV quantity; battery-only uses no hydrogen 10ms
+ ✓ tests/physics.test.ts > parameter sensitivity (physically expected directions) > higher regenerative efficiency recovers more braking energy 7ms
+ ✓ tests/physics.test.ts > invalid inputs > rejects inconsistent or out-of-range parameters 4ms
+ ✓ tests/physics.test.ts > invalid inputs > rejects malformed drive cycles 1ms
+ ✓ tests/physics.test.ts > range test > terminates when onboard energy is exhausted and scales with tank size 60ms
+ ✓ tests/experiments.test.ts > duty simulation > rejects non-contiguous weather and invalid configs 2ms
+ ✓ tests/experiments.test.ts > optimised dispatch (DP benchmark) > is charge-sustaining, meets demand, closes the balance and beats every rule on SOC-corrected hydrogen 1031ms
+ ✓ tests/experiments.test.ts > optimised dispatch (DP benchmark) > requires a positive objective weight 3ms
+ ✓ tests/experiments.test.ts > sweeps and Pareto front > marks only non-dominated points 3ms
+ ✓ tests/experiments.test.ts > sweeps and Pareto front > a threshold sweep produces distinct outcomes 22ms
+ ✓ tests/experiments.test.ts > forecasting (experimental) > solves linear systems and recovers an exact linear relationship 2ms
+ ✓ tests/experiments.test.ts > forecasting (experimental) > uses a chronological split and never sees the test period 46ms
+ ✓ tests/experiments.test.ts > forecasting (experimental) > refuses data with gaps instead of silently filling them 3ms
+ ✓ tests/experiments.test.ts > reproducibility > identical inputs and model version give identical outputs and hashes 18ms
+ ✓ tests/experiments.test.ts > reproducibility > canonical JSON is key-order independent and rejects non-finite numbers 0ms
+ ✓ tests/experiments.test.ts > reproducibility > the DP benchmark is deterministic 177ms
+
+ Test Files  5 passed (5)
+      Tests  59 passed (59)
+   Start at  23:44:23
+   Duration  1.85s (tests 89%, import 6%, transform 4%, worker 1%)
+
+vitest exit=0

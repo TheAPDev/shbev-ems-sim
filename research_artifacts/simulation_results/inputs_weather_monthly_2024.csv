@@ -1,0 +1,26 @@
+# Derived in-database by public.weather_monthly() from weather_observations
+dataset_id,class,month,days,mean_daily_ghi_kwh_m2,mean_temp_c,max_ghi_wm2,max_temp_c,missing_hours
+nasa_power_hyderabad_2024,derived from observed,1,31,4.27904284274194,22.6668010629633,802.15,32.56,0
+nasa_power_hyderabad_2024,derived from observed,2,29,5.51542295258621,26.0243965675091,949.35,36.1,0
+nasa_power_hyderabad_2024,derived from observed,3,31,5.80085635080645,30.0341263689021,989.58,41.11,0
+nasa_power_hyderabad_2024,derived from observed,4,30,6.0874046875,33.5555833419164,977.88,43.52,0
+nasa_power_hyderabad_2024,derived from observed,5,31,6.22517288306452,32.0134946402683,1008.72,43.88,0
+nasa_power_hyderabad_2024,derived from observed,6,30,5.0128515625,28.1729999886619,923.35,39.06,0
+nasa_power_hyderabad_2024,derived from observed,7,31,3.80894254032258,26.158870943131,838.58,34.03,0
+nasa_power_hyderabad_2024,derived from observed,8,31,4.40135181451613,26.0516801188069,798.53,31.48,0
+nasa_power_hyderabad_2024,derived from observed,9,30,4.42630833333333,25.0612221850289,959.33,30.28,0
+nasa_power_hyderabad_2024,derived from observed,10,31,4.78015776209677,24.8524461997453,879.55,31.15,0
+nasa_power_hyderabad_2024,derived from observed,11,30,4.61246145833333,21.0481666882833,807.1,28.8,0
+nasa_power_hyderabad_2024,derived from observed,12,31,3.75225226814516,21.7320430009596,767.62,29.77,0
+nasa_power_dubai_2024,derived from observed,1,31,4.02400277217742,20.8164381609168,709.55,30.18,0
+nasa_power_dubai_2024,derived from observed,2,29,4.4980390625,20.1405172430236,866.35,31.22,0
+nasa_power_dubai_2024,derived from observed,3,31,5.02407711693548,22.6756317013053,921.97,34.68,0
+nasa_power_dubai_2024,derived from observed,4,30,5.93344947916667,26.659694425265,971.4,38.28,0
+nasa_power_dubai_2024,derived from observed,5,31,6.98570514112903,32.3489784989306,1020,46.68,0
+nasa_power_dubai_2024,derived from observed,6,30,6.903690625,37.0137639019224,979.85,48.52,0
+nasa_power_dubai_2024,derived from observed,7,31,6.21179233870968,37.5593279074597,915.67,47.75,0
+nasa_power_dubai_2024,derived from observed,8,31,5.77986038306452,34.9163170911932,913.15,44.84,0
+nasa_power_dubai_2024,derived from observed,9,30,5.9503796875,32.8138749890857,908.22,41.68,0
+nasa_power_dubai_2024,derived from observed,10,31,5.15825453629032,30.7964919331253,833.08,39.08,0
+nasa_power_dubai_2024,derived from observed,11,30,4.35019557291667,26.7728194501665,752.67,36.75,0
+nasa_power_dubai_2024,derived from observed,12,31,3.63842867943548,21.0779301158843,691.7,30.03,0

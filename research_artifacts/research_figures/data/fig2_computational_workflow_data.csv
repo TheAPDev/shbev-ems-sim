@@ -1,0 +1,9 @@
+step,content
+Inputs,"Drive cycle (WLTC/EPA, 1 s) · hourly GHI, T (NASA POWER) synthetic trip schedule · vehicle parameters"
+Road load,"$P_{wheel} = v\,(ma + mgC_{rr}\cos\theta + \frac{1}{2}\rho C_dAv^2 + mg\sin\theta)$"
+PV model,"$P_{pv} = P_{STC}\,(G/1000)\,PR\,[1+\gamma(T_c-25)]$"
+EMS rule,Speed threshold $v_{th}$ + SOC recovery band → fuel-cell command (ramp-limited)
+Allocation,"Eq. (1) power balance · Eq. (2) SOC · Eq. (3) H$_2$ limits: SOC, battery power, $P_{FC}$, tank"
+Ledger + metrics,"Energy ledger (J) → 48 metrics, Eq. (4) $J$"
+Verification,16 physical-identity checks per run
+Record,Config + model/data versions + SHA-256 hash

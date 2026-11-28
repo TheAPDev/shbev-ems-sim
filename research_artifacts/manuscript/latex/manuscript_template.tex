@@ -1,0 +1,139 @@
+% ICISAS 2026 manuscript SKELETON based on the official IEEE conference LaTeX template
+% (conference-latex-template.zip from https://www.ieee.org/conferences/publishing/templates).
+% Contains NO manuscript prose: every \AUTHORTEXT{...} must be replaced by text written by the authors
+% (ICISAS 2026 forbids generative-AI writing, revising or rephrasing of any part of the article).
+% Not compiled in this environment (no TeX installation); compile with pdflatex + bibtex, or Overleaf.
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+\newcommand{\AUTHORTEXT}[1]{\colorbox{yellow}{\parbox{0.95\linewidth}{\color{red}\textbf{[AUTHOR-WRITTEN TEXT REQUIRED: #1]}}}}
+\graphicspath{{../../research_figures/}}
+
+\begin{document}
+
+% Proposed title, verbatim from the authors. See ../title_verification.md before finalising.
+\title{AI-Driven Energy Management and Performance Optimization of an Integrated Solar--Hydrogen System: A Simulation-Based Study}
+
+% Authors as specified by the authors (3); affiliation lines verbatim from the original paper.
+\author{
+\IEEEauthorblockN{Meghna Mahakul}
+\IEEEauthorblockA{B.Tech. Chemical Engineering\\ BITS Pilani, Dubai Campus\\ Dubai, United Arab Emirates\\ meghnamahakul333@gmail.com}
+\and
+\IEEEauthorblockN{Deeksha Shashidhar}
+\IEEEauthorblockA{Dept. of Electrical and Electronics Engineering\\ B.Tech. Electronics and Computer Engineering\\ BITS Pilani, Dubai Campus\\ Dubai, United Arab Emirates\\ deekshashashi7@gmail.com}
+\and
+\IEEEauthorblockN{Aayushmaan Pandab}
+\IEEEauthorblockA{B.Tech. CSE (AI \& ML)\\ Woxsen University\\ Hyderabad, India\\ aayushmaanpandab@gmail.com}
+}
+
+\maketitle
+
+\begin{abstract}
+\AUTHORTEXT{abstract}
+\end{abstract}
+
+\begin{IEEEkeywords}
+\AUTHORTEXT{index terms}
+\end{IEEEkeywords}
+
+\section{Introduction}
+\AUTHORTEXT{introduction}
+
+\section{Related Work}
+\AUTHORTEXT{literature review (verified candidates: ../../reference_audit.csv)}
+
+\section{System Architecture}
+\AUTHORTEXT{architecture description}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_system_architecture.pdf}
+\caption{\AUTHORTEXT{caption; facts in captions/fig1\_facts.md}}
+\label{fig:arch}
+\end{figure*}
+
+\section{Mathematical Model}
+\AUTHORTEXT{text; (1)--(4) are from the original paper, (5)--(8) are implementation extensions}
+\begin{equation} P_{load} = P_{solar} + P_{fuelcell} + P_{battery} \label{eq:balance}\end{equation}
+\begin{equation} SOC(t+1) = SOC(t) + \frac{P_{battery}\,\Delta t}{C} \label{eq:soc}\end{equation}
+\begin{equation} H = \frac{P_{FC}}{\eta_{FC}\,LHV} \label{eq:h2}\end{equation}
+\begin{equation} J = \alpha E + \beta H + \gamma C + \delta D \label{eq:J}\end{equation}
+\begin{equation} P_{wheel} = v\left(ma + mgC_{rr}\cos\theta + \tfrac{1}{2}\rho C_d A v^2 + mg\sin\theta\right) \label{eq:road}\end{equation}
+\begin{equation} P_{pv} = P_{STC}\,\frac{G}{1000}\,PR\,[1+\gamma_T(T_c-25)] \label{eq:pv}\end{equation}
+\begin{equation} T_c = T_a + \frac{(NOCT-20)\,G}{800} \label{eq:tc}\end{equation}
+\begin{equation} m_{H_2,corr} = m_{H_2} + \frac{\Delta E_{cell}}{\eta\,\eta_{FC}\,LHV} \label{eq:corr}\end{equation}
+
+\section{Simulation Methodology}
+\AUTHORTEXT{methodology}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig2_computational_workflow.pdf}
+\caption{\AUTHORTEXT{caption; facts in captions/fig2\_facts.md}}
+\label{fig:workflow}
+\end{figure}
+
+\begin{table}[t]
+\caption{\AUTHORTEXT{table title}}
+\label{tab:datasets}
+\centering\footnotesize
+\begin{tabular}{llrl}
+\hline
+Dataset & Class & Records & Resolution \\ \hline
+WLTC Class 1 & Regulatory standard & 1\,612 & 1 s \\
+WLTC Class 3b & Regulatory standard & 1\,801 & 1 s \\
+EPA UDDS / HWFET & Regulatory standard & 1\,370 / 766 & 1 s \\
+NASA POWER Hyderabad 2024 & Observed (sat./reanalysis) & 8\,784 & 1 h \\
+NASA POWER Dubai 2024 & Observed (sat./reanalysis) & 8\,784 & 1 h \\
+Trip schedules (3) & Synthetic & 6\,547 & per trip \\ \hline
+\end{tabular}
+\end{table}
+
+\section{Results}
+\AUTHORTEXT{results interpretation}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{fig3_solar_resource_pv.pdf}\caption{\AUTHORTEXT{caption; captions/fig3\_facts.md}}\label{fig:solar}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{fig4_hydrogen_inventory.pdf}\caption{\AUTHORTEXT{caption; captions/fig4\_facts.md}}\label{fig:h2}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{fig5_energy_balance_losses.pdf}\caption{\AUTHORTEXT{caption; captions/fig5\_facts.md}}\label{fig:balance}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{fig6_strategy_comparison.pdf}\caption{\AUTHORTEXT{caption; captions/fig6\_facts.md}}\label{fig:strategies}\end{figure}
+
+\begin{table}[t]
+\caption{\AUTHORTEXT{table title}}
+\label{tab:strategies}
+\centering\footnotesize
+\begin{tabular}{lrrrr}
+\hline
+Strategy & H$_2$ (g) & SOC-corr. H$_2$ (g) & Final SOC (\%) & FC starts \\ \hline
+Speed threshold (paper) & 16.46 & 19.90 & 68.9 & 9 \\
+Threshold, PV off & 21.12 & 40.56 & 63.8 & 9 \\
+FC load-following & 25.80 & 19.64 & 72.1 & 31 \\
+Battery + PV only & 0.00 & 21.27 & 63.2 & 0 \\
+DP optimum (ext.) & 20.68 & 19.61 & 70.4 & 21 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{fig7_sensitivity.pdf}\caption{\AUTHORTEXT{caption; captions/fig7\_facts.md}}\label{fig:sens}\end{figure}
+
+\section{Verification}
+\AUTHORTEXT{verification (internal consistency only; no measured vehicle data)}
+
+\section{Discussion}
+\AUTHORTEXT{discussion and limitations}
+
+\section{Conclusion}
+\AUTHORTEXT{conclusion}
+
+\section*{Declaration of AI Use}
+\AUTHORTEXT{AI-use declaration (facts: ../ai\_use\_record.md)}
+
+\section*{Acknowledgment}
+\AUTHORTEXT{optional}
+
+% References: cite with \cite{key}; only cited entries are printed. Keys: ../../reference_audit.csv
+\bibliographystyle{IEEEtran}
+\bibliography{../../references}
+
+\end{document}

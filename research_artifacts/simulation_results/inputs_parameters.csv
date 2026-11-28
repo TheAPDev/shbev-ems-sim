@@ -1,0 +1,80 @@
+# provenance: paper = stated in Sharma et al. 2026 (doi:10.5281/zenodo.21597354); assumption = not in the paper
+preset,parameter,label,value,unit,provenance,source
+pilot_3w,vehicle.massKg,Vehicle test mass,550,kg,assumption,implementation assumption
+pilot_3w,vehicle.dragCoefficient,Drag coefficient C_d,0.45,–,assumption,implementation assumption
+pilot_3w,vehicle.frontalAreaM2,Frontal area A,1.7,m²,assumption,implementation assumption
+pilot_3w,vehicle.rollingResistance,Rolling resistance C_rr,0.012,–,assumption,implementation assumption
+pilot_3w,vehicle.drivetrainEfficiency,Drivetrain efficiency,0.85,–,assumption,implementation assumption
+pilot_3w,vehicle.regenEfficiency,Regenerative braking efficiency,0.6,–,assumption,implementation assumption
+pilot_3w,vehicle.auxiliaryPowerW,Auxiliary load,300,W,assumption,implementation assumption
+pilot_3w,vehicle.gradePercent,Road grade,0,%,assumption,implementation assumption
+pilot_3w,pv.ratedPowerWp,PV rated power,1215,Wp,paper,§IX-B: “three 405 Wp PV panels” → 1215 Wp.
+pilot_3w,pv.moduleEfficiency,Module efficiency (STC),0.2,–,assumption,implementation assumption
+pilot_3w,pv.performanceRatio,PV derate (non-thermal),0.85,–,assumption,implementation assumption
+pilot_3w,pv.tempCoeffPerC,Power temperature coefficient,-0.0035,1/°C,assumption,implementation assumption
+pilot_3w,pv.noctC,NOCT,45,°C,assumption,implementation assumption
+pilot_3w,pv.irradianceWm2,Plane-of-array irradiance (trip),800,W/m²,assumption,implementation assumption
+pilot_3w,pv.ambientTempC,Ambient temperature (trip),30,°C,assumption,implementation assumption
+pilot_3w,fuelCell.ratedPowerW,Fuel-cell rated power,5000,W,paper,§IX-B: “a three-wheeler with a 5 kW PEM fuel cell”.
+pilot_3w,fuelCell.minPowerW,Fuel-cell minimum on-power,500,W,assumption,implementation assumption
+pilot_3w,fuelCell.efficiency,Fuel-cell efficiency η_FC,0.5,–,assumption,implementation assumption
+pilot_3w,fuelCell.rampUpWps,Fuel-cell ramp-up limit,500,W/s,assumption,implementation assumption
+pilot_3w,fuelCell.tankCapacityKg,H₂ tank capacity,0.7,kg,paper,§IX-B: “0.7 kg H₂ tank”.
+pilot_3w,fuelCell.initialFillFraction,Initial tank fill,1,–,assumption,implementation assumption
+pilot_3w,battery.capacityKwh,Battery capacity C,5,kWh,assumption,implementation assumption
+pilot_3w,battery.socInitial,Initial SOC,0.7,–,assumption,implementation assumption
+pilot_3w,battery.socMin,Minimum SOC,0.2,–,assumption,implementation assumption
+pilot_3w,battery.socMax,Maximum SOC,0.9,–,assumption,implementation assumption
+pilot_3w,battery.maxDischargeW,Max discharge power,15000,W,assumption,implementation assumption
+pilot_3w,battery.maxChargeW,Max charge power,7500,W,assumption,implementation assumption
+pilot_3w,battery.chargeEfficiency,Charge efficiency,0.96,–,assumption,implementation assumption
+pilot_3w,battery.dischargeEfficiency,Discharge efficiency,0.96,–,assumption,implementation assumption
+pilot_3w,ems.speedThresholdKmh,Switching speed threshold,40,km/h,paper,§VII-B: “thresholds shift the 40 km/h baseline by route and conditions”.
+pilot_3w,ems.socRecoveryLow,Recovery entry SOC,0.3,–,assumption,implementation assumption
+pilot_3w,ems.socRecoveryHigh,Recovery exit SOC,0.5,–,assumption,implementation assumption
+pilot_3w,ems.recoveryChargeW,Recovery charge power,1500,W,assumption,implementation assumption
+pilot_3w,cost.hydrogenPricePerKg,Hydrogen price,10,USD/kg,paper,§III-C cites a $10–15/kg fuel price for Indian FCEV adoption [13]; §XI gives present LCOH $2.5–6/kg. Lower bound of the pump-price range used.
+pilot_3w,cost.electricityPricePerKwh,Electricity price,0.1,USD/kWh,assumption,implementation assumption
+pilot_3w,cost.alpha,α — energy weight,1,per kWh,assumption,implementation assumption
+pilot_3w,cost.beta,β — hydrogen weight,1,per kg,assumption,implementation assumption
+pilot_3w,cost.gamma,γ — cost weight,1,per USD,assumption,implementation assumption
+pilot_3w,cost.delta,δ — degradation weight,1,per cycle,assumption,implementation assumption
+car_illustrative,vehicle.massKg,Vehicle test mass,1900,kg,assumption,implementation assumption
+car_illustrative,vehicle.dragCoefficient,Drag coefficient C_d,0.29,–,assumption,implementation assumption
+car_illustrative,vehicle.frontalAreaM2,Frontal area A,2.3,m²,assumption,implementation assumption
+car_illustrative,vehicle.rollingResistance,Rolling resistance C_rr,0.009,–,assumption,implementation assumption
+car_illustrative,vehicle.drivetrainEfficiency,Drivetrain efficiency,0.88,–,assumption,implementation assumption
+car_illustrative,vehicle.regenEfficiency,Regenerative braking efficiency,0.65,–,assumption,implementation assumption
+car_illustrative,vehicle.auxiliaryPowerW,Auxiliary load,800,W,assumption,implementation assumption
+car_illustrative,vehicle.gradePercent,Road grade,0,%,assumption,implementation assumption
+car_illustrative,pv.ratedPowerWp,PV rated power,1000,Wp,assumption,implementation assumption
+car_illustrative,pv.moduleEfficiency,Module efficiency (STC),0.2,–,assumption,implementation assumption
+car_illustrative,pv.performanceRatio,PV derate (non-thermal),0.85,–,assumption,implementation assumption
+car_illustrative,pv.tempCoeffPerC,Power temperature coefficient,-0.0035,1/°C,assumption,implementation assumption
+car_illustrative,pv.noctC,NOCT,45,°C,assumption,implementation assumption
+car_illustrative,pv.irradianceWm2,Plane-of-array irradiance (trip),800,W/m²,assumption,implementation assumption
+car_illustrative,pv.ambientTempC,Ambient temperature (trip),30,°C,assumption,implementation assumption
+car_illustrative,fuelCell.ratedPowerW,Fuel-cell rated power,90000,W,assumption,implementation assumption
+car_illustrative,fuelCell.minPowerW,Fuel-cell minimum on-power,5000,W,assumption,implementation assumption
+car_illustrative,fuelCell.efficiency,Fuel-cell efficiency η_FC,0.5,–,assumption,implementation assumption
+car_illustrative,fuelCell.rampUpWps,Fuel-cell ramp-up limit,10000,W/s,assumption,implementation assumption
+car_illustrative,fuelCell.tankCapacityKg,H₂ tank capacity,5.6,kg,assumption,implementation assumption
+car_illustrative,fuelCell.initialFillFraction,Initial tank fill,1,–,assumption,implementation assumption
+car_illustrative,battery.capacityKwh,Battery capacity C,12,kWh,assumption,implementation assumption
+car_illustrative,battery.socInitial,Initial SOC,0.7,–,assumption,implementation assumption
+car_illustrative,battery.socMin,Minimum SOC,0.2,–,assumption,implementation assumption
+car_illustrative,battery.socMax,Maximum SOC,0.9,–,assumption,implementation assumption
+car_illustrative,battery.maxDischargeW,Max discharge power,80000,W,assumption,implementation assumption
+car_illustrative,battery.maxChargeW,Max charge power,40000,W,assumption,implementation assumption
+car_illustrative,battery.chargeEfficiency,Charge efficiency,0.96,–,assumption,implementation assumption
+car_illustrative,battery.dischargeEfficiency,Discharge efficiency,0.96,–,assumption,implementation assumption
+car_illustrative,ems.speedThresholdKmh,Switching speed threshold,40,km/h,paper,§VII-B: “thresholds shift the 40 km/h baseline by route and conditions”.
+car_illustrative,ems.socRecoveryLow,Recovery entry SOC,0.3,–,assumption,implementation assumption
+car_illustrative,ems.socRecoveryHigh,Recovery exit SOC,0.5,–,assumption,implementation assumption
+car_illustrative,ems.recoveryChargeW,Recovery charge power,15000,W,assumption,implementation assumption
+car_illustrative,cost.hydrogenPricePerKg,Hydrogen price,10,USD/kg,paper,§III-C cites a $10–15/kg fuel price for Indian FCEV adoption [13]; §XI gives present LCOH $2.5–6/kg. Lower bound of the pump-price range used.
+car_illustrative,cost.electricityPricePerKwh,Electricity price,0.1,USD/kWh,assumption,implementation assumption
+car_illustrative,cost.alpha,α — energy weight,1,per kWh,assumption,implementation assumption
+car_illustrative,cost.beta,β — hydrogen weight,1,per kg,assumption,implementation assumption
+car_illustrative,cost.gamma,γ — cost weight,1,per USD,assumption,implementation assumption
+car_illustrative,cost.delta,δ — degradation weight,1,per cycle,assumption,implementation assumption

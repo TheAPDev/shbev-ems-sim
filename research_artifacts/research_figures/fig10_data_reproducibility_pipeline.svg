@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="198.18pt" height="252.36pt" viewBox="0 0 198.18 252.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-14T07:53:31.389587</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 252.36 
+L 198.18 252.36 
+L 198.18 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 6.9084 31.536 
+L 66.2796 31.536 
+Q 69.2091 31.536 69.2091 28.566 
+L 69.2091 13.914 
+Q 69.2091 10.944 66.2796 10.944 
+L 6.9084 10.944 
+Q 3.9789 10.944 3.9789 13.914 
+L 3.9789 28.566 
+Q 3.9789 31.536 6.9084 31.536 
+z
+" clip-path="url(#pcbf613660a)" style="fill: #ffffff; stroke: #e69f00; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 75.2634 31.536 
+L 122.9166 31.536 
+Q 125.8461 31.536 125.8461 28.566 
+L 125.8461 13.914 
+Q 125.8461 10.944 122.9166 10.944 
+L 75.2634 10.944 
+Q 72.3339 10.944 72.3339 13.914 
+L 72.3339 28.566 
+Q 72.3339 31.536 75.2634 31.536 
+z
+" clip-path="url(#pcbf613660a)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 131.9004 31.536 
+L 191.2716 31.536 
+Q 194.2011 31.536 194.2011 28.566 
+L 194.2011 13.914 
+Q 194.2011 10.944 191.2716 10.944 
+L 131.9004 10.944 
+Q 128.9709 10.944 128.9709 13.914 
+L 128.9709 28.566 
+Q 128.9709 31.536 131.9004 31.536 
+z
+" clip-path="url(#pcbf613660a)" style="fill: #ffffff; stroke: #999999; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 9.8379 68.166 
+L 188.3421 68.166 
+Q 191.2716 68.166 191.2716 65.196 
+L 191.2716 48.564 
+Q 191.2716 45.594 188.3421 45.594 
+L 9.8379 45.594 
+Q 6.9084 45.594 6.9084 48.564 
+L 6.9084 65.196 
+Q 6.9084 68.166 9.8379 68.166 
+z
+" clip-path="url(#pcbf613660a)" style="fill: #ffffff; stroke: #0072b2; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 9.8379 97.866 
+L 188.3421 97.866 
+Q 191.2716 97.866 191.2716 94.896 
+L 191.2716 82.224 
+Q 191.2716 79.254 188.3421 79.254 
+L 9.8379 79.254 
+Q 6.9084 79.254 6.9084 82.224 
+L 6.9084 94.896 
+Q 6.9084 97.866 9.8379 97.866 
+z
+" clip-path="url(#pcbf613660a)" style="fill: #ffffff; stroke: #0072b2; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 9.8379 127.566 
+L 188.3421 127.566 
+Q 191.2716 127.566 191.2716 124.596 
+L 191.2716 111.924 
+Q 191.2716 108.954 188.3421 108.954 
+L 9.8379 108.954 
+Q 6.9084 108.954 6.9084 111.924 
+L 6.9084 124.596 
+Q 6.9084 127.566 9.8379 127.566 
+z
+" clip-path="url(#pcbf613660a)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 9.8379 157.266 
+L 188.3421 157.266 
+Q 191.2716 157.266 191.2716 154.296 
+L 191.2716 141.624 
+Q 191.2716 138.654 188.3421 138.654 
+L 9.8379 138.654 
+Q 6.9084 138.654 6.9084 141.624 
+L 6.9084 154.296 
+Q 6.9084 157.266 9.8379 157.266 
+z
+" clip-path="url(#pcbf613660a)" style="fill: #ffffff; stroke: #cc79a7; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 11.7909 189.936 
+L 92.6451 189.936 
+Q 95.5746 189.936 95.5746 186.966 
+L 95.5746 172.314 
+Q 95.5746 169.344 92.6451 169.344 
+L 11.7909 169.344 
+Q 8.8614 169.344 8.8614 172.314 
+L 8.8614 186.966 
+Q 8.8614 189.936 11.7909 189.936 
+z
+" clip-path="url(#pcbf613660a)" style="fill: #ffffff; stroke: #009e73; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 105.5349 189.936 
+L 186.3891 189.936 
+Q 189.3186 189.936 189.3186 186.966 
+L 189.3186 172.314 
+Q 189.3186 169.344 186.3891 169.344 
+L 105.5349 169.344 
+Q 102.6054 169.344 102.6054 172.314 
+L 102.6054 186.966 
+Q 102.6054 189.936 105.5349 189.936 
+z
+" clip-path="url(#pcbf613660a)" style="fill: #ffffff; stroke: #d55e00; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 9.8379 220.626 
+L 188.3421 220.626 
+Q 191.2716 220.626 191.2716 217.656 
+L 191.2716 204.984 
+Q 191.2716 202.014 188.3421 202.014 
+L 9.8379 202.014 
+Q 6.9084 202.014 6.9084 204.984 
+L 6.9084 217.656 
+Q 6.9084 220.626 9.8379 220.626 
+z
+" clip-path="url(#pcbf613660a)" style="fill: #ffffff; stroke: #009e73; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font: 5.7px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(13.155867 19.619597)">NASA POWER API</text>
+    <text style="font: 5.7px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(14.453953 25.588387)">(hourly G, T, wind)</text>
+   </g>
+   <g id="text_2">
+    <text style="font: 5.7px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(77.339156 19.619597)">UNECE/JRC, EPA</text>
+    <text style="font: 5.7px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(85.400203 25.588387)">drive cycles</text>
+   </g>
+   <g id="text_3">
+    <text style="font: 5.7px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(140.294273 19.619597)">Deterministic md5</text>
+    <text style="font: 5.7px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(140.141977 25.588387)">schedule generator</text>
+   </g>
+   <g id="text_4">
+    <text style="font: 5.6px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(19.493875 55.282775)">In-database ingestion (SQL migrations): SHA-256 check of cycle files,</text>
+    <text style="font: 5.6px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(29.570813 61.15735)">fill value → NULL + QC flag, physical bounds, no gap filling</text>
+   </g>
+   <g id="text_5">
+    <text style="font: 5.6px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="99.09" y="89.900062" transform="rotate(-0 99.09 89.900062)">PostgreSQL (Supabase, row-level security): 29,664 records with provenance</text>
+   </g>
+   <g id="text_6">
+    <text style="font: 5.6px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="99.09" y="119.600062" transform="rotate(-0 99.09 119.600062)">Engine shbev-ems@0.1.0: deterministic TypeScript (browser worker or Node)</text>
+   </g>
+   <g id="text_7">
+    <text style="font: 5.6px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="99.09" y="149.300062" transform="rotate(-0 99.09 149.300062)">Run record: configuration + model version + dataset SHA-256 → input hash</text>
+   </g>
+   <g id="text_8">
+    <text style="font: 5.7px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(30.299273 178.024941)">Verification checks</text>
+    <text style="font: 5.7px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(34.332023 183.993731)">(16–17 per run)</text>
+   </g>
+   <g id="text_9">
+    <text style="font: 5.7px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(122.974969 178.019597)">CSV results, figures</text>
+    <text style="font: 5.7px 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(134.486297 183.999075)">and tables</text>
+   </g>
+   <g id="text_10">
+    <text style="font: 5.6px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="99.09" y="212.660062" transform="rotate(-0 99.09 212.660062)">Reproduce: re-execute configuration, compare hash and every metric</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 36.594 31.14 
+Q 36.594 38.565 36.594 45.207376 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 38.194 42.007376 
+L 36.594 45.207376 
+L 34.994 42.007376 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 99.09 31.14 
+Q 99.09 38.565 99.09 45.207376 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 100.69 42.007376 
+L 99.09 45.207376 
+L 97.49 42.007376 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 161.586 31.14 
+Q 161.586 38.565 161.586 45.207376 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 163.186 42.007376 
+L 161.586 45.207376 
+L 159.986 42.007376 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 99.09 67.77 
+Q 99.09 73.71 99.09 78.867376 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 100.69 75.667376 
+L 99.09 78.867376 
+L 97.49 75.667376 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 99.09 97.47 
+Q 99.09 103.41 99.09 108.567376 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 100.69 105.367376 
+L 99.09 108.567376 
+L 97.49 105.367376 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 99.09 127.17 
+Q 99.09 133.11 99.09 138.267376 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 100.69 135.067376 
+L 99.09 138.267376 
+L 97.49 135.067376 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 71.748 156.87 
+Q 61.983 163.305 52.87149 169.309359 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 56.423888 168.884549 
+L 52.87149 169.309359 
+L 54.663081 166.212554 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 126.432 156.87 
+Q 136.197 163.305 145.30851 169.309359 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 143.516919 166.212554 
+L 145.30851 169.309359 
+L 141.756112 168.884549 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 52.218 189.54 
+Q 61.983 195.975 71.09451 201.979359 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 69.302919 198.882554 
+L 71.09451 201.979359 
+L 67.542112 201.554549 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 145.962 189.54 
+Q 136.197 195.975 127.08549 201.979359 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 130.637888 201.554549 
+L 127.08549 201.979359 
+L 128.877081 198.882554 
+z
+" style="stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcbf613660a">
+   <rect x="1.44" y="1.44" width="195.3" height="249.48"/>
+  </clipPath>
+ </defs>
+</svg>

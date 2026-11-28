@@ -1,0 +1,6 @@
+# Input-data verification against published cycle distances. No measured vehicle data exist for model validation.
+item,quantity,computed,reference,abs_diff,reference_source
+wltc_class1,distance_km,11.427666666666685,11.428,0.00033333333331597714,published cycle distance (UNECE GTR 15 / EPA)
+wltc_class3b,distance_km,23.2662777777778,23.266,0.00027777777780002566,published cycle distance (UNECE GTR 15 / EPA)
+epa_udds,distance_km,11.990238388888889,11.99,0.00023838888888860765,published cycle distance (UNECE GTR 15 / EPA)
+epa_hwfet,distance_km,16.506549888888873,16.51,0.003450111111128251,published cycle distance (UNECE GTR 15 / EPA)
